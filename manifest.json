@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Open in Local IDE",
+  "version": "1.0",
+  "description": "Injects a custom UI action next to file paths to open files in PyCharm or Cursor.",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com","*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_icon": "icon.png"
+  }
+}
